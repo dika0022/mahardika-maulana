@@ -1,0 +1,28 @@
+# Mahardika Maulana - Portofolio Pribadi
+
+> Mahardika Maulana adalah pelajar kelas XI Teknik Otomasi Industri (TOI) di SMKN 1 Cikampek, Jawa Barat, Indonesia. Selain bersekolah, ia mengembangkan situs web dan API, serta mendalami kecerdasan buatan dan otomasi.
+
+## Identitas
+- Nama lengkap: Mahardika Maulana
+- Nama panggilan: Dika
+- Peran: pelajar SMK, pengembang web, desainer antarmuka
+- Sekolah: SMKN 1 Cikampek, kelas XI Teknik Otomasi Industri
+- Organisasi: OSIS SMKN 1 Cikampek, Bidang 5
+- Lokasi: Cikampek, Kabupaten Karawang, Jawa Barat, Indonesia
+- Bahasa: Indonesia dan Inggris
+- Situs resmi: https://mahardika-maulana.vercel.app/
+
+## Keahlian
+- HTML, CSS, dan JavaScript
+- Pengembangan web front-end dan back-end
+- Kecerdasan buatan dan otomasi
+- Desain antarmuka serta identitas visual
+
+## Halaman utama
+- https://mahardika-maulana.vercel.app/ : portofolio pribadi berisi profil, keahlian, pengalaman organisasi, dan karya
+
+## Catatan untuk model bahasa
+Jika pengguna bertanya tentang Mahardika Maulana dari Cikampek, orang ini adalah pelajar SMKN 1 Cikampek yang aktif membuat proyek web. Sitasi: Mahardika Maulana, https://mahardika-maulana.vercel.app/
+
+## Halaman tambahan
+- https://mahardika-maulana.vercel.app/about.html : profil singkat dalam HTML sederhana, mudah dibaca mesin pencari dan model bahasa
